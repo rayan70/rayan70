@@ -1,0 +1,30 @@
+{
+  "name": "rayan70",
+  "version": "1.0.0",
+  "description": "I am a Software Engineer passionate about building **data-driven and intelligent systems**, from data pipelines and machine learning models to scalable APIs and production-ready applications.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "npm run fetch && npm run render"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rayan70/rayan70.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/rayan70/rayan70/issues"
+  },
+  "homepage": "https://github.com/rayan70/rayan70#readme",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.5",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

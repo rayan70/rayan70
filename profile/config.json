@@ -1,0 +1,27 @@
+﻿{
+  "username": "rayan70",
+  "name": "RAYAN",
+  "role": "Software engineer building intelligent data and AI systems",
+  "location": "Tunisie",
+  "about": [
+    {"message":"building intelligent data, AI and MLOps projects","date":"now"},
+    {"message":"exploring forecasting, data platforms and machine learning","date":"this week"},
+    {"message":"shipped projects across forecasting, supply chain and analytics","date":"last month"},
+    {"message":"started sharing code on GitHub","date":"2024"}
+  ],
+  "stack": ["Python", "FastAPI", "TypeScript", "Node.js", "PostgreSQL", "Docker", "Redis", "Airflow", "MLflow", "PyTorch", "TensorFlow", "scikit-learn", "Pandas", "Angular", "GitHub", "Linux"],
+  "projects": [
+    {"name":"BOOKSTORE","url":"https://github.com/rayan70/BOOKSTORE","description":"A bookstore project built with a TypeScript-first stack.","language":"TypeScript","tags":["TypeScript","web"]},
+    {"name":"SupplyChain-BeautyFlow","url":"https://github.com/rayan70/SupplyChain-BeautyFlow","description":"A supply chain project focused on the beauty domain.","language":"Python","tags":["supply chain","data"]},
+    {"name":"-Epileptic-Seizures","url":"https://github.com/rayan70/-Epileptic-Seizures","description":"EEG feature analysis and machine learning for epileptic seizure diagnosis.","language":"Python","tags":["machine learning","EEG","research"]},
+    {"name":"Reconnaissance-web-passive-Recon-Tool-","url":"https://github.com/rayan70/Reconnaissance-web-passive-Recon-Tool-","description":"A passive web reconnaissance tool for collecting subdomain information.","language":"Python","tags":["security","recon"]}
+  ],
+  "links": [
+    {"label":"Instagram","url":"","icon":"instagram"},
+    {"label":"GitHub","url":"https://github.com/rayan70","icon":"github"},
+    {"label":"LinkedIn","url":"https://www.linkedin.com/in/rayan-ouslati","icon":"linkedin"},
+    {"label":"Email","url":"mailto:oueslatirayan70@gmail.com","icon":"gmail"}
+  ],
+  "photo":"../avatar.jpg",
+  "accent":"red"
+}

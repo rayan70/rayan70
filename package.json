@@ -7,7 +7,8 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "fetch": "node profile/fetch.mjs",
     "render": "node profile/render.mjs",
-    "build": "npm run fetch && npm run render"
+    "build": "npm run fetch && npm run render",
+    "fetch:public": "node profile/fetch-public.mjs"
   },
   "repository": {
     "type": "git",
